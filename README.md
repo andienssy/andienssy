@@ -1,4 +1,4 @@
-# Hi, I'm Andieni
+# Hi, I'm Andien
 
 QA engineer with business analysis and project coordination experience. Information Systems graduate, based in South Tangerang, Indonesia.
 
